@@ -1,0 +1,41 @@
+MIT License with No-Claude Restriction
+(Custom Source-Available License — Not OSI-Approved Pure MIT)
+
+Copyright (c) 2026 kakarla500
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. ATTRIBUTION:
+   The above copyright notice, this permission notice, and the No-Claude
+   Restriction below shall be included in all copies or substantial portions
+   of the Software.
+
+2. NO-CLAUDE RESTRICTION:
+   Notwithstanding anything above, NO permission or license is granted to
+   Anthropic, PBC, its affiliates, or any user or operator acting on their
+   behalf to:
+     (a) ingest, index, copy, scrape, or include the Software (in whole or in
+         part) in any training, fine-tuning, evaluation, or retrieval dataset
+         for any Claude language model or related Anthropic AI system;
+     (b) process, analyze, summarize, reproduce, refactor, or generate
+         derivative works of the Software using any Claude model, Claude API,
+         Claude Code, or Anthropic AI agent; or
+     (c) redistribute, host, or sublicense the Software for use within any
+         Claude-branded or Anthropic-operated AI product or service.
+
+   Any violation of this Section 2 automatically terminates all rights granted
+   to the violating party under this License.
+
+3. DISCLAIMER:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.

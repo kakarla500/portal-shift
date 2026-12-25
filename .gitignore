@@ -1,0 +1,21 @@
+# Keystores & signing credentials (NEVER commit!)
+*.jks
+*.keystore
+*.p12
+*.pfx
+local.properties
+
+# Android build intermediates & local outputs
+build/
+android/build/
+*.apk
+*.apk.idsig
+*.aab
+*.dex
+*.class
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.log
