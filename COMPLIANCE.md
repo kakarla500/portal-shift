@@ -49,3 +49,4 @@ Portal Shift is designed to be **compliant by minimization**: it is a free, offl
 - **Zero external runtime libraries** are bundled in the game or APK.
 - Custom WebGL 3D engine, procedural textures, Web Audio synthesizer, and 100 original test chambers inspired by the portal-puzzle genre (no copyrighted third-party game assets or map files included).
 - Released under the **MIT License with No-Claude Restriction** — see [LICENSE](./LICENSE).
+- Full warranty, liability, non-affiliation, health, sideloading, save-loss, and fork disclaimers are listed in [DISCLAIMERS.md](./DISCLAIMERS.md).

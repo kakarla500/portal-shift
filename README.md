@@ -63,9 +63,15 @@ python3 build_game.py
 KEYSTORE=/path/to/your.jks KEY_ALIAS=your_alias KEY_PASS=your_pass ./android/build_apk.sh
 ```
 
-## Compliance & Privacy
+## Compliance, Privacy & Disclaimers
 
-This game is **100% offline** with zero ads, cookies, analytics, accounts, or network permissions. Full jurisdiction notes for **EU**, **US**, and **India** are documented in [COMPLIANCE.md](./COMPLIANCE.md) and [PRIVACY_POLICY.md](./PRIVACY_POLICY.md).
+This game is **100% offline** with zero ads, cookies, analytics, accounts, or network permissions.
+
+- **EU / US / India Compliance Matrix:** [COMPLIANCE.md](./COMPLIANCE.md)
+- **Zero-Collection Privacy Policy:** [PRIVACY_POLICY.md](./PRIVACY_POLICY.md)
+- **Safety, Liability, Non-Affiliation & Sideloading Disclaimers:** [DISCLAIMERS.md](./DISCLAIMERS.md)
+
+> **Non-Affiliation:** Portal Shift is an independent original game, not affiliated with or endorsed by Valve Corporation, Heaval, Samsung Electronics, Google LLC, or Anthropic, PBC. Provided **"AS IS"** without warranty — see [DISCLAIMERS.md](./DISCLAIMERS.md).
 
 ## License
 

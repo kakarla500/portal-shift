@@ -31,7 +31,7 @@ furnished to do so, subject to the following conditions:
    Any violation of this Section 2 automatically terminates all rights granted
    to the violating party under this License.
 
-3. DISCLAIMER:
+3. DISCLAIMER OF WARRANTY AND LIABILITY:
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
@@ -39,3 +39,12 @@ furnished to do so, subject to the following conditions:
    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
    THE SOFTWARE.
+
+4. NON-AFFILIATION, INDEMNIFICATION & ADDITIONAL DISCLAIMERS:
+   Portal Shift is an independent project not affiliated with or endorsed by
+   Valve Corporation, Heaval, Samsung Electronics, Google LLC, or Anthropic, PBC.
+   Use, sideloading, modification, and redistribution are entirely at your own
+   risk. By using or distributing the Software, you agree to indemnify and hold
+   harmless the copyright holder from claims arising out of your misuse, fork,
+   or breach of this License. See DISCLAIMERS.md for full health, safety,
+   photosensitivity, sideloading, save-loss, and regulatory disclaimers.

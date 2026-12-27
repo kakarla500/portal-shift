@@ -349,9 +349,9 @@
       <span>S25 Ultra Ready</span>
     </div>
     <div class="legal-line">
-      Offline single-player • Zero ads, cookies, or trackers • Local saves only • E / PEGI 3 / IARC 3+<br/>
-      Flashing lights warning: enable Reduced Flash in Settings if photosensitive •
-      <button class="link-btn" id="btnTitleCompliance">Privacy &amp; Compliance</button>
+      Offline • Zero ads/cookies/trackers • Independent game (not affiliated with Valve/Heaval/Samsung) • Provided &ldquo;AS IS&rdquo;<br/>
+      Photosensitivity warning: enable Reduced Flash in Settings • Informal E / PEGI 3 / IARC 3+ •
+      <button class="link-btn" id="btnTitleCompliance">Privacy, License &amp; Disclaimers</button>
     </div>
   </div>
 </div>
@@ -448,9 +448,25 @@
       </ul>
     </div>
     <div class="comp-sec">
-      <h3>Health Warning &amp; License</h3>
-      <p><b>Photosensitivity Notice:</b> Portal transitions, fizzlers, and hazards use light flashes. If you experience dizziness or discomfort, stop playing and enable <b>Reduced Flash Effects</b> in Settings.</p>
-      <p style="margin-top:6px;"><b>License:</b> Custom <b>MIT License + No-Claude Restriction</b> (MIT-based source-available license prohibiting ingestion, training, or execution by Anthropic&apos;s Claude). This summary is informational product documentation, not legal advice.</p>
+      <h3>Health, Safety &amp; Motion-Sickness Warning</h3>
+      <ul>
+        <li><b>Photosensitivity:</b> Portal flashes, fizzler scanlines, and hazards may affect photosensitive players. Enable <b>Reduced Flash Effects</b> in Settings and stop immediately if dizzy or uncomfortable.</li>
+        <li><b>Motion Sickness:</b> First-person rotation and momentum flings may cause discomfort; take regular breaks in a well-lit area. Do not play while walking, driving, or operating machinery.</li>
+      </ul>
+    </div>
+    <div class="comp-sec">
+      <h3>Legal Disclaimers &amp; Author Protection</h3>
+      <ul>
+        <li><b>&ldquo;AS IS&rdquo; / No Warranty &amp; No Liability:</b> Provided without warranties of any kind. The author (<code>kakarla500</code>) is not liable for any damages, device wear, overheating, data/save loss, injury, or claims arising from use, sideloading, or modification. Use at your own risk.</li>
+        <li><b>Non-Affiliation &amp; Trademarks:</b> Independent original game — <b>not</b> affiliated with or endorsed by Valve Corporation, Heaval, Samsung Electronics, Google LLC, or Anthropic, PBC. Zero third-party copyrighted assets or maps included.</li>
+        <li><b>Unofficial Copies &amp; Sideloading:</b> Official builds come solely from <code>github.com/kakarla500/portal-shift</code>. Not responsible for tampered/re-signed APKs on third-party sites. Android APK is self-signed; install at your own risk.</li>
+        <li><b>Save Loss &amp; Ratings:</b> No cloud backup; OS/browser clears may erase local progress (use Export JSON). Age rating tags (E / PEGI 3 / IARC 3+) are informal self-descriptions, not official board certifications. Not legal advice.</li>
+        <li><b>No Support / Forks:</b> No update/SLA guarantee. Forks and modified builds are solely the redistributor&apos;s responsibility.</li>
+      </ul>
+    </div>
+    <div class="comp-sec">
+      <h3>License — MIT + No-Claude Restriction</h3>
+      <p>Custom <b>MIT-based source-available license</b> (not pure OSI-approved MIT). Standard MIT attribution &amp; &ldquo;AS IS&rdquo; terms apply, plus a strict <b>No-Claude Restriction</b> prohibiting ingestion, training, evaluation, analysis, refactoring, or execution by Anthropic&apos;s Claude models, APIs, or agents. Violation terminates granted rights. Full text: <code>LICENSE</code> &amp; <code>DISCLAIMERS.md</code>.</p>
     </div>
     <div class="btn-row" style="margin-top:12px;">
       <button class="secondary-btn" id="btnExportData">Export Local Data (JSON)</button>
@@ -2017,7 +2033,7 @@ document.getElementById('btnTitleCompliance').onclick=()=>openCompliance('titleO
 document.getElementById('btnPauseCompliance').onclick=()=>openCompliance('pauseOverlay');
 document.getElementById('btnCloseCompliance').onclick=()=>openOverlay(compReturnTo);
 document.getElementById('btnExportData').onclick=()=>{
-  const blob=new Blob([JSON.stringify({app:'Portal Shift',version:'2.1.0',exportedAt:new Date().toISOString(),data:saveData},null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({app:'Portal Shift',version:'2.1.1',exportedAt:new Date().toISOString(),data:saveData},null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='portal-shift-local-data.json';a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 };
